@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Chile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Playfair+Display+SC&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background: #4b0e0e;
+            color: #000;
+            font-family: 'Times New Roman', serif;
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-family: 'Amarante', cursive;
+            font-size: 12rem;
+            color: #800020;
+            margin: 0;
+        }
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            width: 25%;
+        }
+        .menu a {
+            text-decoration: none;
+            background: #000;
+            color: #e6dada;
+            padding: 1rem;
+            font-size: 1.3rem;
+            font-family: 'Playfair Display SC', serif;
+            border-radius: 8px;
+            text-align: center;
+        }
+        section {
+            min-height: 100vh;
+            padding: 3rem;
+            background: #2b0a0a;
+        }
+        .info-box {
+            background:#4b0e0e;
+            border-radius:12px;
+            padding:2rem;
+            margin-bottom:2rem;
+            display:flex;
+            gap:2rem;
+            align-items:center;
+        }
+        .info-text h2 {
+            font-family:'Amarante', cursive;
+            font-size:4rem;
+            color:#800020;
+        }
+        .info-text p {
+            font-size:1.4rem;
+            line-height:1.6;
+        }
+        .info-box img {
+            width:40%;
+            border-radius:12px;
+        }
+        /* Tarjetas de tipos */
+        .tipos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .tipo-card {
+            background:#2b0a0a;
+            border-radius:12px;
+            padding:1.5rem;
+            text-align:center;
+        }
+        .tipo-card h3 {
+            font-family:'Amarante', cursive;
+            color:#800020;
+            font-size:2.5rem;
+        }
+        .tipo-card p {
+            font-size:1.2rem;
+        }
+        /* Gráfica */
+        #chartContainer {
+            background:#4b0e0e;
+            border-radius:12px;
+            padding:2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Pantalla inicial -->
+    <div class="hero">
+        <h1>Chile</h1>
+        <p>"El fuego y la pasión de México"</p>
+        <div class="menu">
+            <a href="#historia">Historia</a>
+            <a href="#origenes">Orígenes</a>
+            <a href="#tipos">Tipos</a>
+            <a href="#grafica">Gráfica</a>
+        </div>
+    </div>
+
+    <!-- Historia -->
+    <section id="historia">
+        <div class="info-box">
+            <img src="https://quo.mx/wp-content/uploads/2023/04/la-historia-del-chile-en-mexico-1.webp" alt="Historia del chile en México">
+            <div class="info-text">
+                <h2>Historia del Chile en México</h2>
+                <p>El chile ha acompañado la historia de México desde tiempos prehispánicos. Civilizaciones como los mexicas y los mayas lo cultivaban y lo consideraban un elemento esencial en su dieta, en rituales religiosos y hasta en prácticas medicinales.</p>
+                <p>Durante la época colonial, el chile se fusionó con ingredientes traídos de Europa y Asia, dando origen a nuevas formas de cocina mestiza. Platillos como los moles y las salsas se convirtieron en emblemas de la gastronomía mexicana.</p>
+                <p>En la actualidad, el chile sigue siendo protagonista: desde las cocinas tradicionales hasta la alta gastronomía, pasando por la industria alimentaria y la cultura popular.</p>
+                <p>Su impacto no es solo culinario: el chile es también un símbolo de resistencia cultural y de orgullo nacional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Orígenes -->
+    <section id="origenes">
+        <div class="info-box">
+            <img src="https://www.mexicodesconocido.com.mx/sites/default/files/nodes/inline/chiles_.jpg" alt="Orígenes del chile en México">
+            <div class="info-text">
+                <h2>Orígenes del Chile</h2>
+                <p>El chile tiene sus raíces en Mesoamérica, donde fue domesticado hace más de 6,000 años. Los pueblos originarios lo cultivaron y lo convirtieron en parte esencial de su alimentación, medicina y rituales.</p>
+                <p>Desde México, el chile viajó al resto del mundo tras el intercambio colombiano, transformando cocinas en Asia, Europa y África. Hoy, su origen mesoamericano sigue siendo motivo de orgullo y símbolo de identidad nacional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tipos -->
+    <section id="tipos">
+        <div class="info-box">
+            <div class="info-text">
+                <h2>Tipos de Chiles</h2>
+                <div class="tipos-grid">
+                    <div class="tipo-card"><h3>Jalapeño</h3><p>De picor moderado, cultivado en Veracruz y Chihuahua. Se consume fresco en salsas, rellenos y escabeches.</p></div>
+                    <div class="tipo-card"><h3>Habanero</h3><p>Extremadamente picante, cultivado en Yucatán. Se usa en salsas tradicionales y es símbolo de la cocina peninsular.</p></div>
+                    <div class="tipo-card"><h3>Poblano</h3><p>Suave y versátil, cultivado en Puebla. Es la base de los chiles en nogada y se consume relleno o en rajas.</p></div>
+                    <div class="tipo-card"><h3>Serrano</h3><p>Picante fresco, cultivado en Hidalgo y Puebla. Se usa en salsas crudas y guisos caseros.</p></div>
+                    <div class="tipo-card"><h3>Guajillo</h3><p>Chile seco de sabor profundo, cultivado en Zacatecas y Durango. Se usa en moles, adobos y salsas.</p></div>
+                    <div class="tipo-card"><h3>Ancho</h3><p>Poblano seco, cultivado en Puebla. De sabor dulce y ahumado, esencial en moles y adobos.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gráfica -->
+    <section id="grafica">
+        <div class="info-box">
+            <div class="info-text">
+                <h2>Consumo de Chiles en México</h2>
+                <p>La siguiente gráfica muestra una estimación comparativa de cuáles chiles se consumen más en México.</p>
+                <div id="chartContainer">
+                    <canvas id="chileChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('chileChart').getContext('2d');
+        const chileChart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Jalapeño', 'Habanero', 'Poblano', 'Serrano', 'Guajillo', 'Ancho'],
+                datasets: [{
+                    label: 'Consumo relativo',
+                    data: [90, 40, 70, 60, 50, 55], // valores estimados
+                    backgroundColor: [
+                        '#800020','#a83232','#d94f4f','#e67c73','#f2b179','#f2d179'
+                    ]
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Nivel de consumo (estimado)' }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
